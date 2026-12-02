@@ -11,6 +11,7 @@
     "data:onet": "node scripts/fetch-onet.js && node scripts/build-onet.js",
     "data:wages": "node scripts/fetch-wages.js",
     "check-links": "node scripts/check-links.js",
+    "snapshot": "node scripts/build-snapshot.js",
     "test": "node --test test/*.test.js"
   },
   "dependencies": {

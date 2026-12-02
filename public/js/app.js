@@ -30,12 +30,13 @@ function renderList() {
   $("more").hidden = state.jobs.length >= state.total;
 }
 
-function renderSources(sources) {
+function renderSources(sources, snapshotDate) {
   const ok = sources.filter((s) => s.ok);
   const down = sources.filter((s) => !s.ok);
   const link = (s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a>`;
-  let html = ok.length ? `Live listings from ${ok.map(link).join(", ")}.` : "";
-  if (down.length) html += ` ${down.map((s) => esc(s.name)).join(", ")} ${down.length === 1 ? "is" : "are"} unavailable right now.`;
+  let html = ok.length ? `${api.isSnapshot ? "Listings" : "Live listings"} from ${ok.map(link).join(", ")}.` : "";
+  if (api.isSnapshot && snapshotDate) html += ` Snapshot taken ${new Date(snapshotDate).toLocaleDateString(undefined, { month: "long", day: "numeric", year: "numeric" })}; some jobs may be filled.`;
+  else if (down.length) html += ` ${down.map((s) => esc(s.name)).join(", ")} ${down.length === 1 ? "is" : "are"} unavailable right now.`;
   $("sources").innerHTML = html.trim();
 }
 
@@ -50,7 +51,7 @@ async function search({ append = false } = {}) {
     state.fields = data.fields;
     buildChips();
     renderList();
-    renderSources(data.sources);
+    renderSources(data.sources, data.snapshotDate);
   } catch (e) {
     if (e.name === "AbortError") return;
     $("count").textContent = "We couldn't load job listings right now.";
@@ -73,7 +74,7 @@ $("chips").addEventListener("click", (e) => {
 });
 $("list").addEventListener("click", (e) => {
   const b = e.target.closest(".job");
-  if (b) location.hash = `#/job/${encodeURIComponent(b.dataset.id)}`;
+  if (b) location.hash = api.jobHash(b.dataset.id);
 });
 $("more").addEventListener("click", () => {
   state.offset += PAGE;
@@ -175,15 +176,15 @@ function close() {
 }
 
 $("back").addEventListener("click", () => {
-  if (history.length > 1 && location.hash.startsWith("#/job/")) history.back();
+  if (history.length > 1 && api.idFromHash(location.hash)) history.back();
   else location.hash = "";
 });
 
 // ---------- Routing (#/job/<id> so a job page can be bookmarked or refreshed) ----------
 
 function route() {
-  const m = location.hash.match(/^#\/job\/(.+)$/);
-  if (m) openJob(decodeURIComponent(m[1]));
+  const id = api.idFromHash(location.hash);
+  if (id) openJob(id);
   else { close(); window.scrollTo(0, 0); }
 }
 window.addEventListener("hashchange", route);
