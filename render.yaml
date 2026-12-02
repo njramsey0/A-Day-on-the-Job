@@ -1,0 +1,16 @@
+# Render free web service. See README > Deploy for free.
+services:
+  - type: web
+    name: a-day-on-the-job
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: BLS_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false

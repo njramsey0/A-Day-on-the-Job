@@ -1,0 +1,672 @@
+{
+ "about": "Curated certification catalog. 'match' lists SOC code prefixes (most specific wins). Every URL is checked by `npm run check-links`.",
+ "certs": [
+  {
+   "id": "nclex-rn",
+   "name": "NCLEX-RN licensure exam",
+   "provider": "NCSBN",
+   "url": "https://www.ncsbn.org/exams.page",
+   "note": "Required to practice as an RN in the US.",
+   "match": [
+    "29-1141"
+   ]
+  },
+  {
+   "id": "nclex-pn",
+   "name": "NCLEX-PN licensure exam",
+   "provider": "NCSBN",
+   "url": "https://www.ncsbn.org/exams.page",
+   "note": "Required to work as an LPN or LVN in the US.",
+   "match": [
+    "29-2061"
+   ]
+  },
+  {
+   "id": "bls",
+   "name": "Basic Life Support (BLS)",
+   "provider": "American Heart Association",
+   "url": "https://cpr.heart.org/en/courses/basic-life-support-course-options",
+   "note": "Expected by nearly every healthcare employer.",
+   "match": [
+    "29-",
+    "31-",
+    "31-1121",
+    "31-1122",
+    "31-1131",
+    "31-1132",
+    "33-2011",
+    "33-9092",
+    "53-3011"
+   ]
+  },
+  {
+   "id": "acls",
+   "name": "Advanced Cardiac Life Support (ACLS)",
+   "provider": "American Heart Association",
+   "url": "https://cpr.heart.org/en/courses/acls-course-options",
+   "note": "Opens doors to ICU and emergency units.",
+   "match": [
+    "29-1141",
+    "29-1171",
+    "29-1216",
+    "29-1229",
+    "29-2042",
+    "29-2043"
+   ]
+  },
+  {
+   "id": "nremt",
+   "name": "EMT and Paramedic certification",
+   "provider": "NREMT",
+   "url": "https://www.nremt.org",
+   "note": "National certification most states use to license EMTs and paramedics.",
+   "match": [
+    "29-2042",
+    "29-2043",
+    "33-2011"
+   ]
+  },
+  {
+   "id": "cpht",
+   "name": "Certified Pharmacy Technician (CPhT)",
+   "provider": "PTCB",
+   "url": "https://ptcb.org/credentials/certification/certified-pharmacy-technician/",
+   "note": "The most widely recognized pharmacy technician credential.",
+   "match": [
+    "29-2052",
+    "31-9095"
+   ]
+  },
+  {
+   "id": "ccma",
+   "name": "Certified Clinical Medical Assistant (CCMA)",
+   "provider": "NHA",
+   "url": "https://www.nhanow.com/certification/nha-certifications/certified-clinical-medical-assistant-(ccma)",
+   "note": "A common hiring requirement for medical assistants.",
+   "match": [
+    "31-9092",
+    "31-9097",
+    "29-2072",
+    "31-1131"
+   ]
+  },
+  {
+   "id": "cpt-nha",
+   "name": "Certified Phlebotomy Technician (CPT)",
+   "provider": "NHA",
+   "url": "https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)",
+   "note": "Shows you can draw blood safely and accurately.",
+   "match": [
+    "31-9097",
+    "29-2012"
+   ]
+  },
+  {
+   "id": "redcross-cpr",
+   "name": "First Aid, CPR and AED",
+   "provider": "American Red Cross",
+   "url": "https://www.redcross.org/take-a-class/first-aid",
+   "note": "Often required for jobs that care for or supervise people.",
+   "match": [
+    "25-2011",
+    "25-2012",
+    "25-9042",
+    "39-",
+    "33-",
+    "37-",
+    "53-3053",
+    "53-3052",
+    "21-"
+   ]
+  },
+  {
+   "id": "mhfa",
+   "name": "Mental Health First Aid",
+   "provider": "National Council for Mental Wellbeing",
+   "url": "https://mentalhealthfirstaid.org/",
+   "note": "Learn to recognize and respond to mental health crises.",
+   "match": [
+    "21-",
+    "25-",
+    "33-3051",
+    "39-9032"
+   ]
+  },
+  {
+   "id": "osha10",
+   "name": "OSHA 10-Hour Outreach",
+   "provider": "OSHA",
+   "url": "https://www.osha.gov/training/outreach",
+   "note": "Job-site safety training many employers require.",
+   "match": [
+    "47-",
+    "49-",
+    "51-",
+    "53-7",
+    "37-",
+    "45-",
+    "19-4",
+    "17-3"
+   ]
+  },
+  {
+   "id": "nccer",
+   "name": "NCCER Craft Credentials",
+   "provider": "NCCER",
+   "url": "https://www.nccer.org",
+   "note": "Nationally recognized training for construction and maintenance trades.",
+   "match": [
+    "47-",
+    "49-9021",
+    "49-9041",
+    "49-9071",
+    "49-9051"
+   ]
+  },
+  {
+   "id": "aws-welder",
+   "name": "Certified Welder program",
+   "provider": "American Welding Society",
+   "url": "https://www.aws.org/certification-and-education/professional-certification/",
+   "note": "Performance-based welding certification recognized across industries.",
+   "match": [
+    "51-4121",
+    "51-4122",
+    "47-2221",
+    "49-9041"
+   ]
+  },
+  {
+   "id": "epa608",
+   "name": "EPA Section 608 Technician Certification",
+   "provider": "US EPA",
+   "url": "https://www.epa.gov/section608/section-608-technician-certification",
+   "note": "Required by law to work with refrigerants in HVAC systems.",
+   "match": [
+    "49-9021",
+    "49-9031",
+    "49-9071"
+   ]
+  },
+  {
+   "id": "ase",
+   "name": "ASE Certification",
+   "provider": "ASE",
+   "url": "https://www.ase.com",
+   "note": "The standard credential for automotive and truck technicians.",
+   "match": [
+    "49-3023",
+    "49-3031",
+    "49-3021",
+    "49-3022",
+    "49-3042",
+    "49-3043"
+   ]
+  },
+  {
+   "id": "faa-amt",
+   "name": "Aviation Mechanic Certificate (A&P)",
+   "provider": "FAA",
+   "url": "https://www.faa.gov/mechanics/become",
+   "note": "Required to maintain and sign off on aircraft.",
+   "match": [
+    "49-3011",
+    "49-2091"
+   ]
+  },
+  {
+   "id": "faa-107",
+   "name": "Remote Pilot Certificate (Part 107)",
+   "provider": "FAA",
+   "url": "https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot",
+   "note": "Required to fly drones commercially.",
+   "match": [
+    "53-2012",
+    "27-4021",
+    "17-1022",
+    "19-4",
+    "45-"
+   ]
+  },
+  {
+   "id": "faa-pilot",
+   "name": "Pilot Certificates",
+   "provider": "FAA",
+   "url": "https://www.faa.gov/pilots",
+   "note": "Commercial and airline transport pilot certificates.",
+   "match": [
+    "53-2011",
+    "53-2012"
+   ]
+  },
+  {
+   "id": "cdl",
+   "name": "Commercial Driver's License (CDL)",
+   "provider": "FMCSA",
+   "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license",
+   "note": "Required to drive heavy trucks and buses. Rules vary by state.",
+   "match": [
+    "53-3032",
+    "53-3051",
+    "53-3052",
+    "53-3053",
+    "53-7081"
+   ]
+  },
+  {
+   "id": "nsc-ddc",
+   "name": "Defensive Driving Course",
+   "provider": "National Safety Council",
+   "url": "https://www.nsc.org/safety-training/defensive-driving",
+   "note": "Lowers risk and can improve job prospects for drivers.",
+   "match": [
+    "53-3"
+   ]
+  },
+  {
+   "id": "servsafe-fh",
+   "name": "ServSafe Food Handler",
+   "provider": "National Restaurant Association",
+   "url": "https://www.servsafe.com/ServSafe-Food-Handler",
+   "note": "A common requirement for kitchen and service staff.",
+   "match": [
+    "35-"
+   ]
+  },
+  {
+   "id": "servsafe-mgr",
+   "name": "ServSafe Manager",
+   "provider": "National Restaurant Association",
+   "url": "https://www.servsafe.com/ServSafe-Manager",
+   "note": "Helps move toward sous chef and kitchen lead roles.",
+   "match": [
+    "35-1011",
+    "35-1012",
+    "35-2014",
+    "11-9051"
+   ]
+  },
+  {
+   "id": "cpa",
+   "name": "Certified Public Accountant (CPA)",
+   "provider": "AICPA",
+   "url": "https://www.aicpa-cima.com/resources/landing/cpa-exam",
+   "note": "The leading credential for US accountants.",
+   "match": [
+    "13-2011",
+    "13-2051",
+    "11-3031"
+   ]
+  },
+  {
+   "id": "ea",
+   "name": "Enrolled Agent",
+   "provider": "IRS",
+   "url": "https://www.irs.gov/tax-professionals/enrolled-agents",
+   "note": "Federal credential to represent clients in tax matters.",
+   "match": [
+    "13-2082",
+    "13-2011",
+    "43-3031"
+   ]
+  },
+  {
+   "id": "cia",
+   "name": "Certified Internal Auditor (CIA)",
+   "provider": "The IIA",
+   "url": "https://www.theiia.org/en/certifications/cia/",
+   "note": "The global credential for internal auditors.",
+   "match": [
+    "13-2011",
+    "13-2041"
+   ]
+  },
+  {
+   "id": "cfa",
+   "name": "CFA Program",
+   "provider": "CFA Institute",
+   "url": "https://www.cfainstitute.org/programs/cfa-program",
+   "note": "Respected credential for investment and financial analysis.",
+   "match": [
+    "13-2051",
+    "13-2052",
+    "13-2054",
+    "11-3031",
+    "41-3031"
+   ]
+  },
+  {
+   "id": "finra-sie",
+   "name": "Securities Industry Essentials (SIE) exam",
+   "provider": "FINRA",
+   "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam",
+   "note": "The entry exam for securities and investment sales roles.",
+   "match": [
+    "41-3031",
+    "13-2052",
+    "13-2051"
+   ]
+  },
+  {
+   "id": "pmp",
+   "name": "Project Management Professional (PMP)",
+   "provider": "PMI",
+   "url": "https://www.pmi.org/certifications/project-management-pmp",
+   "note": "The most recognized project management credential.",
+   "match": [
+    "11-",
+    "13-1082",
+    "13-1199",
+    "15-1299",
+    "17-2"
+   ]
+  },
+  {
+   "id": "capm",
+   "name": "Certified Associate in Project Management (CAPM)",
+   "provider": "PMI",
+   "url": "https://www.pmi.org/certifications/certified-associate-capm",
+   "note": "An entry-level project management credential.",
+   "match": [
+    "13-1082",
+    "43-6011",
+    "43-6014",
+    "13-1111",
+    "11-"
+   ]
+  },
+  {
+   "id": "shrm",
+   "name": "SHRM-CP certification",
+   "provider": "SHRM",
+   "url": "https://www.shrm.org/credentials/certification/shrm-cp",
+   "note": "Widely requested credential for HR professionals.",
+   "match": [
+    "13-1071",
+    "13-1141",
+    "13-1151",
+    "11-3121",
+    "11-3111",
+    "43-4161"
+   ]
+  },
+  {
+   "id": "ascm-cscp",
+   "name": "Certified Supply Chain Professional (CSCP)",
+   "provider": "ASCM",
+   "url": "https://www.ascm.org/learning-development/certifications-credentials/cscp/",
+   "note": "Covers end-to-end supply chain management.",
+   "match": [
+    "13-1081",
+    "11-3071",
+    "13-1023",
+    "43-5011",
+    "43-5061",
+    "53-1"
+   ]
+  },
+  {
+   "id": "comptia-a",
+   "name": "CompTIA A+",
+   "provider": "CompTIA",
+   "url": "https://www.comptia.org/en-us/certifications/a/",
+   "note": "The standard starting credential for IT support roles.",
+   "match": [
+    "15-1232",
+    "15-1231",
+    "15-1244",
+    "49-2011"
+   ]
+  },
+  {
+   "id": "comptia-sec",
+   "name": "CompTIA Security+",
+   "provider": "CompTIA",
+   "url": "https://www.comptia.org/en-us/certifications/security/",
+   "note": "A baseline security credential many employers require.",
+   "match": [
+    "15-1212",
+    "15-1299.05",
+    "15-1244",
+    "15-1241",
+    "15-1231"
+   ]
+  },
+  {
+   "id": "cissp",
+   "name": "CISSP",
+   "provider": "ISC2",
+   "url": "https://www.isc2.org/certifications/cissp",
+   "note": "Senior-level credential for security professionals.",
+   "match": [
+    "15-1212",
+    "11-3021",
+    "15-1299.05"
+   ]
+  },
+  {
+   "id": "ccna",
+   "name": "Cisco CCNA",
+   "provider": "Cisco",
+   "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+   "note": "Proves you can set up and troubleshoot networks.",
+   "match": [
+    "15-1241",
+    "15-1244",
+    "15-1231",
+    "49-2022"
+   ]
+  },
+  {
+   "id": "aws-ccp",
+   "name": "AWS Certified Cloud Practitioner",
+   "provider": "Amazon Web Services",
+   "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+   "note": "A starting point for cloud work.",
+   "match": [
+    "15-1",
+    "13-1111"
+   ]
+  },
+  {
+   "id": "aws-saa",
+   "name": "AWS Certified Solutions Architect - Associate",
+   "provider": "Amazon Web Services",
+   "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+   "note": "Shows you can design systems on AWS.",
+   "match": [
+    "15-1241",
+    "15-1252",
+    "15-1299.08",
+    "15-1243",
+    "15-1244"
+   ]
+  },
+  {
+   "id": "ms-azure",
+   "name": "Microsoft Azure certifications",
+   "provider": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/",
+   "note": "Role-based cloud and data credentials with free study paths.",
+   "match": [
+    "15-1",
+    "13-1111"
+   ]
+  },
+  {
+   "id": "ms-office",
+   "name": "Microsoft Office Specialist and Excel credentials",
+   "provider": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/",
+   "note": "Prove your Excel, Word, and data skills.",
+   "match": [
+    "43-",
+    "13-",
+    "11-3"
+   ]
+  },
+  {
+   "id": "freecodecamp",
+   "name": "freeCodeCamp certifications",
+   "provider": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn",
+   "note": "Free, project-based coding certifications.",
+   "match": [
+    "15-1252",
+    "15-1253",
+    "15-1254",
+    "15-1255",
+    "15-1251",
+    "15-2051"
+   ]
+  },
+  {
+   "id": "google-it",
+   "name": "Google IT Support Certificate",
+   "provider": "Google",
+   "url": "https://grow.google/certificates/it-support/",
+   "note": "Beginner-friendly path into IT support.",
+   "match": [
+    "15-1232",
+    "15-1231",
+    "43-"
+   ]
+  },
+  {
+   "id": "google-data",
+   "name": "Google Data Analytics Certificate",
+   "provider": "Google",
+   "url": "https://grow.google/certificates/data-analytics/",
+   "note": "Covers spreadsheets, SQL, and visualization for analyst roles.",
+   "match": [
+    "15-2051",
+    "15-2041",
+    "13-1161",
+    "13-2051",
+    "43-9111",
+    "19-"
+   ]
+  },
+  {
+   "id": "google-pm",
+   "name": "Google Project Management Certificate",
+   "provider": "Google",
+   "url": "https://grow.google/certificates/project-management/",
+   "note": "Entry-level project management skills, no degree required.",
+   "match": [
+    "13-1082",
+    "11-",
+    "43-1011"
+   ]
+  },
+  {
+   "id": "google-ux",
+   "name": "Google UX Design Certificate",
+   "provider": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/google-ux-design",
+   "note": "Adds user research and prototyping skills.",
+   "match": [
+    "27-1021",
+    "27-1024",
+    "15-1255",
+    "15-1254",
+    "27-1014"
+   ]
+  },
+  {
+   "id": "google-dm",
+   "name": "Google Digital Marketing and E-commerce Certificate",
+   "provider": "Google",
+   "url": "https://grow.google/certificates/digital-marketing-ecommerce/",
+   "note": "Covers search, social, email marketing, and analytics.",
+   "match": [
+    "11-2021",
+    "13-1161",
+    "27-3031",
+    "41-3011",
+    "27-3043"
+   ]
+  },
+  {
+   "id": "hubspot",
+   "name": "HubSpot Academy certifications",
+   "provider": "HubSpot",
+   "url": "https://academy.hubspot.com/courses",
+   "note": "Free inbound marketing, sales, and content courses.",
+   "match": [
+    "41-",
+    "11-2",
+    "13-1161",
+    "27-3"
+   ]
+  },
+  {
+   "id": "adobe-acp",
+   "name": "Adobe Certified Professional",
+   "provider": "Adobe",
+   "url": "https://learning.adobe.com/certification.html",
+   "note": "Shows proficiency in Adobe design tools.",
+   "match": [
+    "27-1",
+    "27-4",
+    "27-3043",
+    "43-9031",
+    "15-1255"
+   ]
+  },
+  {
+   "id": "praxis",
+   "name": "Praxis exams",
+   "provider": "ETS",
+   "url": "https://praxis.ets.org/",
+   "note": "Used by many states for teacher licensure.",
+   "match": [
+    "25-2",
+    "25-3"
+   ]
+  },
+  {
+   "id": "ms-educator",
+   "name": "Microsoft Educator training",
+   "provider": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/training/educator-center/",
+   "note": "Build skills with classroom tech tools.",
+   "match": [
+    "25-"
+   ]
+  },
+  {
+   "id": "fe-exam",
+   "name": "Fundamentals of Engineering (FE) exam",
+   "provider": "NCEES",
+   "url": "https://ncees.org/exams/fe-exam/",
+   "note": "The first step toward a Professional Engineer license.",
+   "match": [
+    "17-2"
+   ]
+  },
+  {
+   "id": "nala-cp",
+   "name": "Certified Paralegal (CP)",
+   "provider": "NALA",
+   "url": "https://nala.org/certification/",
+   "note": "National credential for paralegals and legal assistants.",
+   "match": [
+    "23-2011",
+    "23-2093",
+    "43-6012"
+   ]
+  },
+  {
+   "id": "nasm-cpt",
+   "name": "NASM Certified Personal Trainer",
+   "provider": "NASM",
+   "url": "https://www.nasm.org/products/become-a-personal-trainer",
+   "note": "A widely recognized personal trainer certification.",
+   "match": [
+    "39-9031",
+    "39-9032"
+   ]
+  }
+ ]
+}

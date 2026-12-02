@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Day On The Job</title>
+<meta name="description" content="Search live job listings, watch a short walkthrough of a typical day, and see the tasks, skills, pay, and certifications for each role.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><span class="dot"></span>A Day On The Job</div>
+
+  <section id="home">
+    <h1>See the workday before you apply.</h1>
+    <p class="lede">Search any job, watch a short walkthrough of a typical day, then read the tasks you would actually do.</p>
+    <div class="search" role="search">
+      <input id="q" type="search" placeholder="Search a job title, like nurse or electrician" aria-label="Search jobs" autocomplete="off">
+    </div>
+    <div class="chips" id="chips" aria-label="Filter by field"></div>
+    <p class="count" id="count" aria-live="polite">Loading live job listings…</p>
+    <p class="sources" id="sources"></p>
+    <ul class="list" id="list"></ul>
+    <button class="chip more" id="more" hidden>Show more jobs</button>
+  </section>
+
+  <section id="detail" class="detail" hidden>
+    <button class="back" id="back">Back to results</button>
+    <div class="meta" id="meta"></div>
+    <h2 id="title"></h2>
+    <p class="listing" id="listing"></p>
+    <p class="apply"><a class="go" id="apply" href="#" target="_blank" rel="noopener noreferrer">View and apply</a></p>
+    <div class="stage" aria-live="off">
+      <div>
+        <div class="clock" id="clock"></div>
+        <div class="scene-title" id="stitle"></div>
+        <p class="scene-text" id="stext"></p>
+      </div>
+      <div class="ctrl">
+        <button class="play" id="play" aria-label="Play or pause">&#10074;&#10074;</button>
+        <div class="segs" id="segs"></div>
+      </div>
+    </div>
+    <p class="note" id="playerNote">A scripted preview of a typical day in this occupation.</p>
+    <div class="tasks">
+      <h3>Everyday tasks</h3>
+      <span id="tasksIntro"></span>
+      <ul id="tasks"></ul>
+    </div>
+    <div class="tasks">
+      <h3>Technical skills</h3>
+      <span>Skills employers look for, and the ones you will use daily.</span>
+      <ul class="skills" id="skills"></ul>
+    </div>
+    <div class="tasks">
+      <h3>Recommended certifications</h3>
+      <span>Each link opens the provider's site in a new tab. Check current fees and requirements there.</span>
+      <ul class="certs" id="certs"></ul>
+    </div>
+    <p class="credit" id="credit"></p>
+  </section>
+</div>
+</body>
+</html>
