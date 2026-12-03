@@ -66,14 +66,18 @@ h1{font:800 clamp(38px,7vw,68px)/1.02 var(--display);letter-spacing:-.03em;margi
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 [hidden]{display:none!important}
 
-/* Additions for live data (same tokens and type scale as the prototype) */
-.sources{font-size:14px;color:var(--muted);margin:-4px 0 14px}
-.sources a,.credit a{color:inherit}
+/* Additions for the career explorer (same tokens and type scale as the prototype) */
+.filters{margin:18px 0 26px}
+.filter-label{font-size:14px;font-weight:600;color:var(--muted);margin:14px 0 0}
+.filters .chips{margin:8px 0 0}
+.select{margin-top:8px;padding-right:34px;color:var(--ink);background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23888' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;appearance:none;font:inherit;max-width:100%}
 .more{display:block;margin:16px auto 0}
-.listing{color:var(--muted);margin:-12px 0 18px}
-.apply{margin:0 0 22px}
-.credit{font-size:14px;color:var(--muted);margin:14px 0 0}
-.flag{display:inline-block;font-size:13px;font-weight:600;color:var(--accent);margin-left:6px}
-.skeleton{opacity:.55}
+.about{max-width:62ch;margin:-8px 0 6px;font-size:18px}
+.also{color:var(--muted);max-width:62ch;margin:0 0 22px}
+.also:empty{display:none}
+.tasks .related{margin:18px 0 0;border-top:0;gap:10px}
+.tasks .related li{display:block;padding:0;border:0}
+.credit{font-size:14px;color:var(--muted);margin:32px 0 0}
+.credit a{color:inherit}
 /* Skill chips: the prototype rule ".tasks ul{display:grid}" outranked ".skills{display:flex}", stacking chips as rows */
 .tasks ul.skills{display:flex;gap:8px;border-top:0}

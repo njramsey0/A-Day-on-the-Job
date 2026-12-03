@@ -1,16 +1,8 @@
-# Render free web service. See README > Deploy for free.
+# Render free static site. See README > Put it online for free.
+# The site is plain files in public/ (data included), so there is nothing to build or run.
 services:
   - type: web
     name: a-day-on-the-job
-    runtime: node
-    plan: free
-    buildCommand: npm install --omit=dev
-    startCommand: npm start
-    healthCheckPath: /healthz
-    envVars:
-      - key: NODE_VERSION
-        value: "22"
-      - key: BLS_API_KEY
-        sync: false
-      - key: ANTHROPIC_API_KEY
-        sync: false
+    runtime: static
+    buildCommand: echo "public/ is prebuilt"
+    staticPublishPath: public

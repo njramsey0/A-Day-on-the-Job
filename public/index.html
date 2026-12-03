@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A Day On The Job</title>
-<meta name="description" content="Search live job listings, watch a short walkthrough of a typical day, and see the tasks, skills, pay, and certifications for each role.">
+<meta name="description" content="Not sure which career to pursue? Explore hundreds of careers: watch a short walkthrough of a typical day, see the everyday tasks, skills and pay, and learn how to get started.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
@@ -15,24 +15,30 @@
   <div class="brand"><span class="dot"></span>A Day On The Job</div>
 
   <section id="home">
-    <h1>See the workday before you apply.</h1>
-    <p class="lede">Search any job, watch a short walkthrough of a typical day, then read the tasks you would actually do.</p>
+    <h1>See the workday before you choose.</h1>
+    <p class="lede">Not sure which path to take? Search any career, watch a short walkthrough of a typical day, then see what it takes to get started.</p>
     <div class="search" role="search">
-      <input id="q" type="search" placeholder="Search a job title, like nurse or electrician" aria-label="Search jobs" autocomplete="off">
+      <input id="q" type="search" placeholder="Search a career, like nurse or electrician" aria-label="Search careers" autocomplete="off">
     </div>
-    <div class="chips" id="chips" aria-label="Filter by field"></div>
-    <p class="count" id="count" aria-live="polite">Loading live job listings…</p>
-    <p class="sources" id="sources"></p>
+    <div class="filters">
+      <p class="filter-label" id="interestLabel">What do you enjoy?</p>
+      <div class="chips" id="interests" role="group" aria-labelledby="interestLabel"></div>
+      <p class="filter-label" id="prepLabel">How much preparation?</p>
+      <div class="chips" id="preps" role="group" aria-labelledby="prepLabel"></div>
+      <p class="filter-label"><label for="field">Field</label></p>
+      <select class="chip select" id="field"><option value="">Any field</option></select>
+    </div>
+    <p class="count" id="count" aria-live="polite">Loading careers…</p>
     <ul class="list" id="list"></ul>
-    <button class="chip more" id="more" hidden>Show more jobs</button>
+    <button class="chip more" id="more" hidden>Show more careers</button>
   </section>
 
   <section id="detail" class="detail" hidden>
-    <button class="back" id="back">Back to results</button>
+    <button class="back" id="back">Back to careers</button>
     <div class="meta" id="meta"></div>
     <h2 id="title"></h2>
-    <p class="listing" id="listing"></p>
-    <p class="apply"><a class="go" id="apply" href="#" target="_blank" rel="noopener noreferrer">View and apply</a></p>
+    <p class="about" id="about"></p>
+    <p class="also" id="also"></p>
     <div class="stage" aria-live="off">
       <div>
         <div class="clock" id="clock"></div>
@@ -44,7 +50,7 @@
         <div class="segs" id="segs"></div>
       </div>
     </div>
-    <p class="note" id="playerNote">A scripted preview of a typical day in this occupation.</p>
+    <p class="note" id="playerNote"></p>
     <div class="tasks">
       <h3>Everyday tasks</h3>
       <span id="tasksIntro"></span>
@@ -52,13 +58,23 @@
     </div>
     <div class="tasks">
       <h3>Technical skills</h3>
-      <span>Skills employers look for, and the ones you will use daily.</span>
+      <span>Tools and know-how you would learn and use in this career.</span>
       <ul class="skills" id="skills"></ul>
+    </div>
+    <div class="tasks">
+      <h3>How to get started</h3>
+      <span id="startIntro"></span>
+      <ul id="start"></ul>
     </div>
     <div class="tasks">
       <h3>Recommended certifications</h3>
       <span>Each link opens the provider's site in a new tab. Check current fees and requirements there.</span>
       <ul class="certs" id="certs"></ul>
+    </div>
+    <div class="tasks">
+      <h3>Similar careers</h3>
+      <span>Careers that use many of the same skills, worth exploring next.</span>
+      <ul class="list related" id="related"></ul>
     </div>
     <p class="credit" id="credit"></p>
   </section>

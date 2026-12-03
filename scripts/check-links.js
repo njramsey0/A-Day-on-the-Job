@@ -1,10 +1,9 @@
-// Checks every certification link (the catalog plus any links saved in generated content) and
-// writes data/link-report.json. The server hides links marked "broken".
+// Checks every certification link in data/certs.json (generated content only picks from this catalog) and
+// writes data/link-report.json. `npm run build` leaves out any link marked "broken".
 // Exit code 1 if any link is broken, so this can gate a deploy:  npm run check-links
 import fs from "node:fs";
 import path from "node:path";
-import { ROOT, config } from "../server/config.js";
-import { cacheList } from "../server/lib/cache.js";
+import { ROOT } from "../lib/config.js";
 
 const CHECKER_UA = "job-day-link-checker/1.0 (+certification link check)";
 const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "data/certs.json"), "utf8")).certs;
@@ -12,7 +11,6 @@ const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "data/certs.json"), "
 const urls = new Map(); // url -> [labels]
 const add = (url, label) => { if (!urls.has(url)) urls.set(url, []); urls.get(url).push(label); };
 for (const c of catalog) add(c.url, `${c.name} (${c.provider})`);
-for (const g of cacheList("generated")) for (const c of g.certs || []) if (c.url) add(c.url, `${c.name} (generated)`);
 
 async function check(url) {
   const attempt = async (method) => {

@@ -1,12 +1,12 @@
-// Downloads BLS OEWS pay for every occupation in data/occupations.json into data/wages.json,
+// Downloads BLS OEWS pay for every occupation in data/onet.json into data/wages.json,
 // so the site never needs to call BLS at runtime. Safe to re-run: it resumes where it stopped.
 // Without a key BLS allows 25 requests/day (25 series each); set BLS_API_KEY (free) for 500/day.
 import fs from "node:fs";
 import path from "node:path";
-import { ROOT, config } from "../server/config.js";
-import { fetchBls, parseBls, seriesId, socOf, DATATYPES } from "../server/wages.js";
+import { ROOT, config } from "../lib/config.js";
+import { fetchBls, parseBls, seriesId, socOf, DATATYPES } from "../lib/bls.js";
 
-const occ = JSON.parse(fs.readFileSync(path.join(ROOT, "data/occupations.json"), "utf8")).occupations;
+const occ = JSON.parse(fs.readFileSync(path.join(ROOT, "data/onet.json"), "utf8")).occupations;
 const file = path.join(ROOT, "data/wages.json");
 const data = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : { wages: {}, missing: [] };
 const missing = new Set(data.missing);

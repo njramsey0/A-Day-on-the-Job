@@ -10,6 +10,7 @@ const outDir = path.join(root, "data/raw/onet");
 const TABLES = [
   "occupation_data", "job_titles", "sample_of_reported_titles", "task_statements",
   "task_ratings", "tasks_to_dwas", "software_skills", "transferable_skills", "knowledge", "job_zones",
+  "job_zone_reference", "education", "career_interest_types", "related_occupations",
 ];
 
 fs.mkdirSync(outDir, { recursive: true });

@@ -2,16 +2,20 @@
   "name": "job-day",
   "version": "1.0.0",
   "private": true,
-  "description": "A Day On The Job: live job listings with a day-in-the-life preview, O*NET tasks and skills, BLS pay, and certification suggestions.",
+  "description": "A Day On The Job: explore careers with a day-in-the-life preview, O*NET tasks and skills, BLS pay, how to get started, and certification suggestions.",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
-    "start": "node server/index.js",
-    "dev": "node --watch server/index.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node scripts/generate.js && node scripts/build-site.js",
+    "generate": "node scripts/generate.js",
+    "build:site": "node scripts/build-site.js",
     "data:onet": "node scripts/fetch-onet.js && node scripts/build-onet.js",
     "data:wages": "node scripts/fetch-wages.js",
     "check-links": "node scripts/check-links.js",
-    "snapshot": "node scripts/build-snapshot.js",
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
