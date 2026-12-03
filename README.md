@@ -31,7 +31,9 @@ a tiny file server. Any static host can serve the same folder.
 Any free static host works, with no build step and no server:
 
 - **Render**: connect the repository; `render.yaml` sets up a free static site.
-- **GitHub Pages, Netlify or Cloudflare Pages**: publish the `public/` folder.
+- **GitHub Pages**: push the repository to GitHub, then in Settings > Pages set Source to "GitHub Actions".
+  `.github/workflows/pages.yml` publishes `public/` on every push, at `https://<your-username>.github.io/<repo>/`.
+- **Netlify or Cloudflare Pages**: publish the `public/` folder.
 
 ## Where the data comes from
 
